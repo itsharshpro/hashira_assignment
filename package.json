@@ -1,0 +1,13 @@
+{
+  "name": "harsh-gupta",
+  "version": "1.0.0",
+  "description": "code",
+  "main": "secret_sharing.js",
+  "scripts": {
+    "start": "hashira_assignment.js",
+    "test": "hashira_assignment.js"
+  },
+  "keywords": [],
+  "author": "Harsh Gupta",
+  "license": "MIT"
+}
